@@ -106,12 +106,5 @@ be checked before commercial use). GitHub search works without it; a `GITHUB_TOK
 - **Blind mode is pattern-based** and can miss names inside images.
 - **Report quality depends on the model you choose;** very small local models are flagged as unreliable.
 
-## Team
 
-Tanish Hora
-
-## Licence
-
-Our code is released under the MIT licence (see `LICENSE`). The public datasets behind the novelty index have their own
-terms (see the note under *Novelty index*).
 "# JudgeLens" 
